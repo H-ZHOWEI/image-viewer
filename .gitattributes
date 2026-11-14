@@ -1,0 +1,13 @@
+# Windows 批处理必须是 CRLF 换行，否则 cmd 执行会出错
+*.bat text eol=crlf
+
+# 图片与可执行文件按二进制处理
+*.exe binary
+*.jpg binary
+*.png binary
+*.tiff binary
+*.ico binary
+
+# 文档按文本处理
+*.md text eol=lf
+*.py text eol=lf
