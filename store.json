@@ -1,0 +1,20 @@
+{
+  "name": "图片查看器",
+  "description": "Windows 照片批量预览工具：缩略图墙、RAW 直读、旋转存正、连拍相似图自动分组。",
+  "version": "",
+  "platforms": [
+    "pc"
+  ],
+  "category": "图片工具",
+  "icon": "🖼️",
+  "color": "#8B5CF6",
+  "tags": [
+    "看图",
+    "RAW",
+    "相似图"
+  ],
+  "homepage": "https://github.com/H-ZHOWEI/image-viewer",
+  "fallback": {
+    "pc": "dist/图片查看器.exe"
+  }
+}
